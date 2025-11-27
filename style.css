@@ -1,1 +1,25 @@
-/* Start coding here */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    height: 100vh;
+    background-color: lightgrey;
+    padding: 50px;
+}
+
+.box-1 {
+    height: 25%;
+    background-color: orange;
+}
+
+.box-2 {
+    height: 25%;
+    background-color: khaki;
+}
+
+.box-3 {
+    height: 50%;
+    background-color: cornflowerblue;
+}
